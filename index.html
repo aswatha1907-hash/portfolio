@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aswatha | Portfolio</title>
+
+  <style>
+    /* ===== RESET ===== */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      background-color: #ffffff;
+      color: #333;
+    }
+
+    /* ===== NAVBAR ===== */
+    header {
+      width: 100%;
+      background: #f8f8f8;
+      padding: 15px 50px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: fixed;
+      top: 0;
+      left: 0;
+      z-index: 1000;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+    }
+
+    header h1 {
+      font-size: 1.5rem;
+      color: #222;
+      letter-spacing: 1px;
+    }
+
+    nav a {
+      text-decoration: none;
+      margin-left: 25px;
+      color: #555;
+      transition: 0.3s;
+      font-weight: 500;
+    }
+
+    nav a:hover {
+      color: #000;
+    }
+
+    /* ===== HERO SECTION ===== */
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-wrap: wrap;
+      padding: 100px 50px;
+      gap: 50px;
+    }
+
+    .hero img {
+      width: 280px;
+      height: 280px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 6px solid #eee;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+    }
+
+    .hero-text {
+      max-width: 500px;
+    }
+
+    .hero-text h2 {
+      font-size: 2.5rem;
+      color: #111;
+      margin-bottom: 10px;
+    }
+
+    .hero-text h3 {
+      font-size: 1.3rem;
+      color: #777;
+      margin-bottom: 20px;
+    }
+
+    .hero-text p {
+      font-size: 1rem;
+      color: #555;
+      line-height: 1.7;
+    }
+
+    /* ===== SECTION STYLING ===== */
+    section {
+      padding: 70px 50px;
+    }
+
+    h2.section-title {
+      font-size: 2rem;
+      text-align: center;
+      margin-bottom: 40px;
+      color: #111;
+      position: relative;
+    }
+
+    h2.section-title::after {
+      content: "";
+      width: 60px;
+      height: 3px;
+      background: #000;
+      position: absolute;
+      bottom: -10px;
+      left: 50%;
+      transform: translateX(-50%);
+      border-radius: 2px;
+    }
+
+    /* ===== ABOUT SECTION ===== */
+    .about p {
+      max-width: 700px;
+      margin: auto;
+      color: #555;
+      font-size: 1rem;
+      line-height: 1.8;
+      text-align: center;
+    }
+
+    /* ===== SKILLS SECTION ===== */
+    .skills {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 25px;
+    }
+
+    .skill-box {
+      background: #fafafa;
+      border-radius: 12px;
+      padding: 25px 40px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+      transition: 0.3s;
+    }
+
+    .skill-box:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+    }
+
+    /* ===== PROJECT SECTION ===== */
+    .projects {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 25px;
+    }
+
+    .project {
+      width: 300px;
+      background: #fafafa;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+      overflow: hidden;
+      transition: 0.3s;
+    }
+
+    .project:hover {
+      transform: translateY(-5px);
+    }
+
+    .project img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+    }
+
+    .project-info {
+      padding: 20px;
+    }
+
+    .project-info h4 {
+      color: #111;
+      margin-bottom: 10px;
+    }
+
+    .project-info p {
+      color: #555;
+      font-size: 0.95rem;
+    }
+
+    /* ===== CONTACT SECTION ===== */
+    .contact {
+      text-align: center;
+    }
+
+    .contact p {
+      font-size: 1rem;
+      color: #555;
+      margin: 8px 0;
+    }
+
+    .contact a {
+      color: #000;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    footer {
+      text-align: center;
+      padding: 25px;
+      background: #f8f8f8;
+      color: #555;
+      margin-top: 40px;
+    }
+
+    /* ===== RESPONSIVE DESIGN ===== */
+    @media (max-width: 768px) {
+      .hero {
+        padding-top: 120px;
+        flex-direction: column;
+      }
+      .hero-text {
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <header>
+    <h1>Aswatha</h1>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="home">
+    <img src="C:\Users\usear\Desktop\aswatha_portfolio\IMG_20240809_233842.jpg" alt="Aswatha Image">
+    <div class="hero-text">
+      <h2>Hello, I'm Aswatha 👋</h2>
+      <h3>AI & Data Science Student | Full Stack Developer | Editor</h3>
+      <p>
+        I’m currently studying <strong>Artificial Intelligence and Data Science (First Year)</strong>.
+        Passionate about technology, design, and innovation — I build beautiful and functional websites and apps.
+      </p>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section class="about" id="about">
+    <h2 class="section-title">About Me</h2>
+    <p>
+      I’m a creative and motivated student pursuing Artificial Intelligence and Data Science. 
+      I love crafting modern and elegant web experiences that blend functionality and style. 
+      My focus is on learning continuously and developing high-quality digital products.
+    </p>
+  </section>
+
+  <!-- ===== SKILLS ===== -->
+  <section id="skills">
+    <h2 class="section-title">My Skills</h2>
+    <div class="skills">
+      <div class="skill-box">Full Stack Development</div>
+      <div class="skill-box">Professional Video & Photo Editing</div>
+      <div class="skill-box">Web Design</div>
+      <div class="skill-box">UI / UX Understanding</div>
+    </div>
+  </section>
+
+  <!-- ===== PROJECTS ===== -->
+  <section id="projects">
+    <h2 class="section-title">Projects</h2>
+    <div class="projects">
+      <div class="project">
+        <img src="C:\Users\usear\Desktop\aswatha_portfolio\wp11346453.jpg" >
+        <div class="project-info">
+          <h4>Simple Login Page</h4>
+          <p>A modern, responsive login page built using HTML, CSS, and JavaScript with elegant form styling.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section id="contact">
+    <h2 class="section-title">Contact Me</h2>
+    <div class="contact">
+      <p>📧 Email: <a href="mailto:aswatha0710@gmail.com">aswatha0710@gmail.com</a></p>
+      <p>📞 Phone: <a href="tel:+919942728438">9942728438</a></p>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <p>© 2025 Aswatha. All rights reserved.</p>
+  </footer>
+
+  <!-- ===== SMALL JS EFFECT ===== -->
+  <script>
+    // Smooth scroll for nav links
+    document.querySelectorAll('nav a').forEach(link => {
+      link.addEventListener('click', e => {
+        e.preventDefault();
+        const target = document.querySelector(link.getAttribute('href'));
+        window.scrollTo({
+          top: target.offsetTop - 70,
+          behavior: 'smooth'
+        });
+      });
+    });
+  </script>
+
+</body>
+</html>
